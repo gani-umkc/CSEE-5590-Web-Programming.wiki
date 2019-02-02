@@ -1,5 +1,10 @@
 ## Video URL
+https://www.youtube.com/watch?v=M_EG4kKFiog&feature=youtu.be
+
+Or 
+
 https://github.com/gani-umkc/CSEE-5590-Web-Programming/blob/master/ICP2/documentation/ICP2.webm
+
 
 ## Rock Paper Scissors
 ![](https://github.com/gani-umkc/CSEE-5590-Web-Programming/blob/master/ICP2/documentation/rps1.PNG)
