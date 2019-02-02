@@ -11,4 +11,4 @@ https://github.com/gani-umkc/CSEE-5590-Web-Programming/blob/master/ICP2/document
 ## Responsive Web Design
 ![](https://github.com/gani-umkc/CSEE-5590-Web-Programming/blob/master/ICP2/documentation/web1.PNG)
 
-![](https://github.com/gani-umkc/CSEE-5590-Web-Programming/blob/master/ICP2/documentation/rps2.PNG)
+![](https://github.com/gani-umkc/CSEE-5590-Web-Programming/blob/master/ICP2/documentation/web2.PNG)
