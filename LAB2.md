@@ -1,0 +1,15 @@
+## Video
+
+## Snake Game
+
+### click Start Game
+![](https://github.com/gani-umkc/CSEE-5590-Web-Programming/blob/master/LAB2/documents/snake1.PNG)
+
+### click Begin Game
+![](https://github.com/gani-umkc/CSEE-5590-Web-Programming/blob/master/LAB2/documents/snake2.PNG)
+
+### Catch Fruit
+![](https://github.com/gani-umkc/CSEE-5590-Web-Programming/blob/master/LAB2/documents/snake3.PNG)
+
+### Tail Extended
+![](https://github.com/gani-umkc/CSEE-5590-Web-Programming/blob/master/LAB2/documents/snake4.PNG)
