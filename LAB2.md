@@ -13,3 +13,18 @@
 
 ### Tail Extended
 ![](https://github.com/gani-umkc/CSEE-5590-Web-Programming/blob/master/LAB2/documents/snake4.PNG)
+
+### 
+![](https://github.com/gani-umkc/CSEE-5590-Web-Programming/blob/master/LAB2/documents/code1.PNG)
+
+### 
+![](https://github.com/gani-umkc/CSEE-5590-Web-Programming/blob/master/LAB2/documents/code2.PNG)
+
+### 
+![](https://github.com/gani-umkc/CSEE-5590-Web-Programming/blob/master/LAB2/documents/code3.PNG)
+
+### 
+![](https://github.com/gani-umkc/CSEE-5590-Web-Programming/blob/master/LAB2/documents/code4.PNG)
+
+### 
+![](https://github.com/gani-umkc/CSEE-5590-Web-Programming/blob/master/LAB2/documents/code_last.PNG)
