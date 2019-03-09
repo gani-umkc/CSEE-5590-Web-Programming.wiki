@@ -14,17 +14,17 @@
 ### Tail Extended
 ![](https://github.com/gani-umkc/CSEE-5590-Web-Programming/blob/master/LAB2/documents/snake4.PNG)
 
-### 
+### Initial Snake coordinates
 ![](https://github.com/gani-umkc/CSEE-5590-Web-Programming/blob/master/LAB2/documents/code1.PNG)
 
-### 
+### Resetting target fruit coordinates
 ![](https://github.com/gani-umkc/CSEE-5590-Web-Programming/blob/master/LAB2/documents/code2.PNG)
 
-### 
+### Consuming Target fruit
 ![](https://github.com/gani-umkc/CSEE-5590-Web-Programming/blob/master/LAB2/documents/code3.PNG)
 
-### 
+### Updating position
 ![](https://github.com/gani-umkc/CSEE-5590-Web-Programming/blob/master/LAB2/documents/code4.PNG)
 
-### 
+### Game over
 ![](https://github.com/gani-umkc/CSEE-5590-Web-Programming/blob/master/LAB2/documents/code_last.PNG)
