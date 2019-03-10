@@ -33,6 +33,6 @@
 
 ![](https://github.com/gani-umkc/CSEE-5590-Web-Programming/blob/master/LAB2/documents/googl1.PNG)
 
-https://github.com/gani-umkc/CSEE-5590-Web-Programming/blob/master/LAB2/documents/googl2.PNG
+![](https://github.com/gani-umkc/CSEE-5590-Web-Programming/blob/master/LAB2/documents/googl1.PNG)
 
-https://github.com/gani-umkc/CSEE-5590-Web-Programming/blob/master/LAB2/documents/googl3.PNG
+![](https://github.com/gani-umkc/CSEE-5590-Web-Programming/blob/master/LAB2/documents/googl1.PNG)
